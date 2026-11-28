@@ -167,4 +167,6 @@ The owner requires stopping feature work when observed daily use or a supported 
 
 Cursor can load the root `AGENTS.md` directly. `CLAUDE.md` imports the shared rules for Claude Code. `.aider.conf.yml` loads shared instructions as read-only context and the two daily records as editable files. Existing model choices and credentials are not changed. These files guide agents; they are not a security sandbox or guaranteed quota enforcement. Configuration references: [Cursor rules](https://cursor.com/docs/rules), [Claude project memory](https://code.claude.com/docs/en/memory), and [Aider YAML configuration](https://aider.chat/docs/config/aider_conf.html).
 
-No project license has been selected. Public repository visibility alone does not grant an open-source license; license selection remains an owner decision.
+## License
+
+PermaNexus is licensed under the [Apache License, Version 2.0](LICENSE). Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in this project is licensed under the same terms, without additional conditions. The license grants no warranty; this research prototype must not be used where hardware safety or data integrity depends on it.
