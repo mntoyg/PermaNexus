@@ -12,7 +12,7 @@ PermaNexus explores a polyglot architecture for extending hardware service life.
 | `src/layer3_omni_agent/` | Go | Concurrent orchestration | Reserved directory |
 | `src/layer4_telemetry_ai/` | Python | Predictive telemetry and AI | Reserved directory |
 
-Read [AGENTS.md](AGENTS.md) before changing the project; see [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and [SECURITY.md](SECURITY.md) to report a vulnerability. [feature.md](feature.md) tracks implemented features and the roadmap; [progress.md](progress.md) records daily work, checks, and corrections; [handoff.md](handoff.md) provides context for the next contributor.
+Read [AGENTS.md](AGENTS.md) before changing the project; see [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow, [SECURITY.md](SECURITY.md) to report a vulnerability, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community standards. [feature.md](feature.md) tracks implemented features and the roadmap; [progress.md](progress.md) records daily work, checks, and corrections; [handoff.md](handoff.md) provides context for the next contributor.
 
 ## First feature: simulated register transactions
 

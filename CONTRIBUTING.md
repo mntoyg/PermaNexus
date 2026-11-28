@@ -7,6 +7,7 @@ Thank you for your interest. PermaNexus is a research prototype for extending ha
 - Read [README.md](README.md) for the architecture and [feature.md](feature.md) for what is implemented, planned, or still needs design.
 - Open an issue before large changes. Items marked **Design required** in `feature.md` (for example P003 and P004) must have an agreed design before any implementation.
 - Report security problems privately; see [SECURITY.md](SECURITY.md).
+- Be respectful; see the [code of conduct](CODE_OF_CONDUCT.md).
 - Contributions must follow [AGENTS.md](AGENTS.md), the shared rules for human and AI contributors.
 
 ## Project rules in short
